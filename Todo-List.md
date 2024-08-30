@@ -1,9 +1,9 @@
 # Implemented Features
 - [x] Modify config to add buttons and tabs to popup window
+- [x] Add icons to created buttons
 
 # Upcoming Features
 ## General
-- [ ] Add icons to created buttons
 - [ ] Allow window to popup before starting any loading for fastest possible popup speed
 - [ ] When window first pops up, the first page displays all available tabs as a button
 - [ ] Button config file stores to SQLite db, reading and storing data is interfaced through GUI instead of manual config file update
